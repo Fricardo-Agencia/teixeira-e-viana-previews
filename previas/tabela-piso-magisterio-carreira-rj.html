@@ -143,9 +143,22 @@
       min-width: 100%;
       height: 100%;
       background: #f7f1e5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .post.is-reels .slide,
+    .post.is-story .slide,
+    .post.is-reels .media,
+    .post.is-story .media {
+      background: #0b1526;
     }
 
     .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
       pointer-events: none;
       user-select: none;
       -webkit-user-drag: none;
@@ -266,17 +279,23 @@
     @media (max-width: 520px) {
       body {
         display: block;
-        min-height: 100vh;
+        min-height: 100dvh;
         padding: 0;
         background: var(--surface);
+        overflow-x: hidden;
       }
 
       .post {
-        width: 100vw;
-        min-height: 100vh;
+        width: 100%;
+        min-height: 100dvh;
         border: 0;
         border-radius: 0;
         box-shadow: none;
+      }
+
+      .post.is-reels {
+        width: 100%;
+        border-radius: 0;
       }
 
       .post-header {
@@ -284,7 +303,14 @@
       }
 
       .media {
-        width: 100vw;
+        width: 100%;
+      }
+
+      .post.is-reels .media {
+        width: 100%;
+        max-height: 76dvh;
+        aspect-ratio: 9 / 16;
+        margin: 0 auto;
       }
     }
     /* Suporte nativo a Stories (9:16) */
@@ -396,51 +422,50 @@
     </section>
 
     <div class="likes">2.890 curtidas</div>
-    <p class="caption"><strong>teixeiraeviana.adv</strong> 🏛️📚 VITÓRIA DO MAGISTÉRIO! Veja quanto seu contracheque deveria estar pagando agora com o Piso Nacional aplicado na carreira!
+    <p class="caption"><strong>teixeiraeviana.adv</strong> 🏛️📚 VITÓRIA DO MAGISTÉRIO RJ! Veja quanto seu contracheque deveria pagar com o Piso Nacional na carreira!
 
-Você é professor ou especialista da rede estadual do Rio de Janeiro (SEEDUC-RJ) e sente que seu salário está congelado há anos? Entenda a realidade que o Estado tenta esconder através de manobras de &quot;abonos complementares&quot;!
+Professor ou especialista da rede estadual (SEEDUC-RJ): seu salário está defasado por manobras de &quot;abonos&quot;? Entenda seus direitos:
 
-⚖️ O QUE A LEI E O STF PACIFICARAM:
-A Lei Federal nº 11.738/2008 e o Supremo Tribunal Federal determinaram com força vinculante: o Piso Nacional do Magistério é VENCIMENTO-BASE, e NÃO remuneração global!
+⚖️ O QUE A LEI E O STF GARANTEM:
+A Lei Federal 11.738/2008 e o STF pacificaram: o Piso Nacional é VENCIMENTO-BASE, e NÃO remuneração global!
+No RJ, a Lei Estadual 1.614/90 exige escalonamento de 12% entre todas as referências (Ref 3 a 9). Pagar apenas abono para quem ganha abaixo do piso é ilegal e achata a carreira.
 
-No Estado do RJ, a Lei Estadual nº 1.614/90 (Plano de Carreira do Magistério) determina o escalonamento obrigatório de 12% entre todas as referências (Ref 3 a Ref 9). Ao pagar apenas um &quot;abono&quot; a quem ganha abaixo do piso, o Estado comete uma ilegalidade flagrante que achata toda a carreira.
+📊 CONFIRA O COMPARATIVO REAL NA TABELA:
 
-📊 ARRASTE PARA O LADO E CONFIRA O QUADRO COMPARATIVO COMPLETO:
+1️⃣ Docente I — 18h:
+• Ref 3: De R$ 1.588,41 ➔ R$ 3.620,23 (+ R$ 2.031,82)
+• Ref 9: De R$ 3.135,19 ➔ R$ 7.145,70 (+ R$ 4.010,51/mês)
 
-1️⃣ Professor Docente I — 18h:
-• Ref 3: De R$ 1.588,41 (abaixo do mínimo!) ➔ para R$ 3.620,23 (+ R$ 2.031,82)
-• Ref 9: De R$ 3.135,19 ➔ para R$ 7.145,70 (+ R$ 4.010,51/mês)
+2️⃣ Docente I — 30h:
+• Ref 3: De R$ 2.647,30 ➔ R$ 6.033,61 (+ R$ 3.386,31)
+• Ref 9: De R$ 5.225,31 ➔ R$ 11.909,27 (+ R$ 6.683,96/mês)
 
-2️⃣ Professor Docente I — 30h:
-• Ref 3: De R$ 2.647,30 ➔ para R$ 6.033,61 (+ R$ 3.386,31)
-• Ref 9: De R$ 5.225,31 ➔ para R$ 11.909,27 (+ R$ 6.683,96/mês)
+3️⃣ Docente I (Ex-FAEP) — 40h:
+• Ref 3: De R$ 3.529,74 ➔ R$ 8.044,83 (+ R$ 4.515,09)
+• Ref 9: De R$ 6.967,11 ➔ R$ 15.879,06 (+ R$ 8.911,95/mês)
 
-3️⃣ Professor (Ex-FAEP) Docente I — 40h:
-• Ref 3: De R$ 3.529,74 ➔ para R$ 8.044,83 (+ R$ 4.515,09)
-• Ref 9: De R$ 6.967,11 ➔ para R$ 15.879,06 (+ R$ 8.911,95/mês)
+4️⃣ Especialistas (Supervisores/Orientadores) — 25h:
+• Ref 3: De R$ 2.206,08 ➔ R$ 5.028,00 (+ R$ 2.821,92)
+• Ref 9: De R$ 4.354,44 ➔ R$ 9.924,38 (+ R$ 5.569,94/mês)
 
-4️⃣ Supervisores, Orientadores, Inspetores e Professores — 25h:
-• Ref 3: De R$ 2.206,08 ➔ para R$ 5.028,00 (+ R$ 2.821,92)
-• Ref 9: De R$ 4.354,44 ➔ para R$ 9.924,38 (+ R$ 5.569,94/mês)
+💥 EFEITO CASCATA NA FOLHA:
+• Triênios (15% a 60%) recalculados sobre o novo base;
+• Gratificações, 13º e férias reajustados;
+• Retroativo dos últimos 5 anos com juros e correção;
+• Paridade assegurada para APOSENTADOS e PENSIONISTAS (Rioprevidência).
 
-💥 O EFEITO CASCATA NA FOLHA:
-• Triênios (15% a 60%) multiplicados proporcionalmente;
-• Gratificações, 13º salário e 1/3 de férias reajustados;
-• Cobrança retroativa dos últimos 5 anos (60 meses de atrasados com juros e correção monetária);
-• Direito assegurado a APOSENTADOS e PENSIONISTAS com paridade constitucional pelo RIOPREVIDÊNCIA!
+⏳ ATENÇÃO À PRESCRIÇÃO:
+Valores prescrevem mês a mês. Cada mês sem requerer é direito perdido.
 
-⏳ ATENÇÃO À PRESCRIÇÃO QUINQUENAL:
-As parcelas devidas pelo Estado prescrevem mês a mês. Cada mês sem buscar a reparação judicial é dinheiro do seu trabalho que se perde definitivamente.
-
-💬 QUER SABER O CÁLCULO EXATO DA SUA MATRÍCULA?
-Comente &quot;PISO&quot; aqui embaixo ou clique no link da bio e envie mensagem no nosso Direct @teixeiraeviana.adv para que nossa equipe pericial analise o seu contracheque.
+💬 QUER O CÁLCULO DA SUA MATRÍCULA?
+Comente &quot;PISO&quot; ou clique no link da bio e envie mensagem no Direct @teixeiraeviana.adv para nossa equipe analisar o seu contracheque.
 
 ---
-#ProfessoresRJ #PisoMagisterio #SEEDUC #PisoSalarial #SEPERJ #EducacaoRJ #ServidorPublicoRJ #MagisterioRJ #CamposDosGoytacazes #DrEdmarTeixeira #TeixeiraEVianaAdvogados <span class="more">mais</span></p>
+#ProfessoresRJ #PisoMagisterio #SEEDUC #SEPERJ #EducacaoRJ #ServidorPublicoRJ #MagisterioRJ #CamposDosGoytacazes #TeixeiraEVianaAdvogados <span class="more">mais</span></p>
     <div class="time">Há 1 hora</div>
   </article>
 
-  <script id="slides-data" type="application/json">["../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-01.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-02.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-03.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-04.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-05.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-06.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-07.png?v=1795732685389","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-08.png?v=1795732685389"]</script>
+  <script id="slides-data" type="application/json">["../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-01.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-02.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-03.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-04.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-05.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-06.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-07.png?v=1796161713720","../saidas/carrosseis/tabela-piso-magisterio-carreira-rj/slide-08.png?v=1796161713720"]</script>
   <script>
     const slides = JSON.parse(document.getElementById("slides-data")?.textContent || "[]");
     const track = document.getElementById("track");
@@ -469,7 +494,8 @@ Comente &quot;PISO&quot; aqui embaixo ou clique no link da bio e envie mensagem 
         video.loop = true;
         video.style.width = "100%";
         video.style.height = "100%";
-        video.style.objectFit = "cover";
+        video.style.objectFit = "contain";
+        video.style.background = "#0b1526";
         slide.appendChild(video);
       } else {
         const img = document.createElement("img");
@@ -497,6 +523,9 @@ Comente &quot;PISO&quot; aqui embaixo ou clique no link da bio e envie mensagem 
       [...dots.children].forEach((dot, index) => dot.classList.toggle("active", index === current));
       prev.disabled = current === 0;
       next.disabled = current === slides.length - 1;
+      const isVideoSlide = slides[current]?.split("?")[0].toLowerCase().endsWith(".mp4");
+      prev.style.display = (slides.length <= 1 || isVideoSlide) ? "none" : "block";
+      next.style.display = (slides.length <= 1 || isVideoSlide) ? "none" : "block";
     }
 
     function go(delta) {
@@ -516,7 +545,7 @@ Comente &quot;PISO&quot; aqui embaixo ou clique no link da bio e envie mensagem 
     next.addEventListener("click", () => handleTap(1));
 
     media.addEventListener("pointerdown", (event) => {
-      if (event.target.closest("button")) return;
+      if (event.target.closest("button") || event.target.tagName === "VIDEO") return;
       dragging = true;
       didDrag = false;
       startX = event.clientX;
