@@ -60,10 +60,9 @@
   {
     "slug": "reels-piso-conta-retroativo",
     "titulo": "De R$ 5 Mil para R$ 12 Mil: Como Funciona a Conta do Retroativo do Piso",
-    "status": "Publicado no Instagram",
+    "status": "pronto_para_aprovacao",
     "imagem": "saidas/videos/capa-reels-piso-conta-retroativo.png",
-    "preview": "previas/reels-piso-conta-retroativo.html",
-    "permalink": "https://www.instagram.com/reel/Dgqcby0t5cU/"
+    "preview": "previas/reels-piso-conta-retroativo.html"
   },
   {
     "slug": "reels-piso-precatorio-idosos",
@@ -83,10 +82,9 @@
   {
     "slug": "reels-piso-efeito-cascata-rj",
     "titulo": "O Efeito Cascata na Carreira dos Professores do RJ Após Decisão do STF",
-    "status": "Publicado no Instagram",
+    "status": "pronto_para_aprovacao",
     "imagem": "saidas/videos/capa-reels-piso-efeito-cascata-rj.png",
-    "preview": "previas/reels-piso-efeito-cascata-rj.html",
-    "permalink": "https://www.instagram.com/reel/DgvzGL0MSm3/"
+    "preview": "previas/reels-piso-efeito-cascata-rj.html"
   },
   {
     "slug": "reels-piso-quem-nao-entrou",
@@ -95,5 +93,12 @@
     "imagem": "saidas/videos/capa-reels-piso-quem-nao-entrou.png",
     "preview": "previas/reels-piso-quem-nao-entrou.html",
     "permalink": "https://www.instagram.com/reel/DgiFy94skcb/"
+  },
+  {
+    "slug": "reels-escola-piso",
+    "titulo": "Piso Nacional do Magistério: O Direito dos Professores na Escola",
+    "status": "pronto_para_aprovacao",
+    "imagem": "saidas/videos/capa-reels-escola-piso.png",
+    "preview": "previas/reels-escola-piso.html"
   }
 ]
