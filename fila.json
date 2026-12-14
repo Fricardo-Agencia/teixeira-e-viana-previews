@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T17:19:37.095Z",
+  "atualizadoEm": "2026-12-14T17:24:19.082Z",
   "total": 15,
   "itens": [
     {
@@ -217,7 +217,8 @@
       "slug": "reels-alerta-golpe",
       "titulo": "Alerta de Golpe: Cuidado com Falsos Contatos no WhatsApp!",
       "tipo": "reels",
-      "status": "pronto_para_aprovacao",
+      "status": "Publicado no Instagram",
+      "permalink": "https://www.instagram.com/reel/Dg7-zo4MZKq/",
       "urlsPublicas": [
         "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/capa-reels-alerta-golpe.png",
         "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/reels-alerta-golpe/video.mp4"
