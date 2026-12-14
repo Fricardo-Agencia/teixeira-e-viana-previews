@@ -97,9 +97,15 @@
   {
     "slug": "reels-escola-piso",
     "titulo": "Piso Nacional do Magistério: O Direito dos Professores na Escola",
-    "status": "Publicado no Instagram",
+    "status": "pronto_para_aprovacao",
     "imagem": "saidas/videos/capa-reels-escola-piso.png",
-    "preview": "previas/reels-escola-piso.html",
-    "permalink": "https://www.instagram.com/reel/Dg71Hk2Mw34/"
+    "preview": "previas/reels-escola-piso.html"
+  },
+  {
+    "slug": "reels-alerta-golpe",
+    "titulo": "Alerta de Golpe: Cuidado com Falsos Contatos no WhatsApp!",
+    "status": "pronto_para_aprovacao",
+    "imagem": "saidas/videos/capa-reels-alerta-golpe.png",
+    "preview": "previas/reels-alerta-golpe.html"
   }
 ]
