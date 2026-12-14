@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T15:52:34.751Z",
+  "atualizadoEm": "2026-12-14T15:59:28.308Z",
   "total": 14,
   "itens": [
     {
@@ -203,14 +203,17 @@
       "slug": "reels-escola-piso",
       "titulo": "Piso Nacional do Magistério: O Direito dos Professores na Escola",
       "tipo": "reels",
-      "status": "pronto_para_aprovacao",
+      "status": "Publicado no Instagram",
       "urlsPublicas": [
         "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/capa-reels-escola-piso.png",
         "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/reels-escola-piso/video.mp4"
       ],
       "legenda": "⚖️ PISO NACIONAL DO MAGISTÉRIO: O QUE TODO PROFESSOR PRECISA SABER!\n\nMuitos profissionais da educação ainda têm dúvidas sobre como o Piso Nacional deve ser aplicado na prática e quais são os seus reflexos na carreira.\n\n💬 Tem dúvidas sobre o seu contracheque ou processo? Comente \"PISO\" aqui embaixo ou clique no link da bio para falar com a equipe da Teixeira e Viana Advogados!\n\n---\n#PisoMagisterio #ProfessoresRJ #EducacaoRJ #DireitoDoServidor #TeixeiraEVianaAdvogados",
       "preview": "https://fricardo-agencia.github.io/teixeira-e-viana-previews/previas/reels-escola-piso.html",
-      "capa": "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/capa-reels-escola-piso.png"
+      "capa": "https://fricardo-agencia.github.io/teixeira-e-viana-previews/saidas/videos/capa-reels-escola-piso.png",
+      "permalink": "https://www.instagram.com/reel/Dg71Hk2Mw34/",
+      "mediaId": "18487977166113049",
+      "publicadoEm": "2026-12-14T15:59:28.308Z"
     }
   ]
 }
